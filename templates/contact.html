@@ -1,0 +1,101 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Contact Page</title>
+</head>
+<body>
+    <nav class="navbar container" aria-label="Main navigation">
+      <a class="logo" href="#home">RM<span>.</span></a>
+      <button class="menu-toggle" id="menu-toggle" aria-label="Toggle navigation" aria-expanded="false">
+        <span></span><span></span><span></span>
+      </button>
+      <div class="nav-links" id="nav-links">
+        <a href="Rahulmalu01/">Home</a>
+        <a href="#about">About</a>
+        <a href="#skills">Skills</a>
+        <a href="#projects">Projects</a>
+        <a href="#experience">Experience</a>
+        <a href="Rahulmalu01/contact.html" class="nav-contact">Let's Talk <span>↗</span></a>
+      </div>
+    </nav>
+    <section class="section contact-section" id="contact">
+      <div class="container">
+        <div class="section-heading">
+          <p class="eyebrow">05 / GET IN TOUCH</p>
+          <h2>Have an idea? Let's <span>talk about it.</span></h2>
+          <p class="section-description">Interested in an internship, a project collaboration or a technical conversation? Send me a message.</p>
+        </div>
+
+        <div class="contact-grid">
+          <div class="contact-info">
+            <div class="contact-info-card">
+              <span class="contact-label">EMAIL</span>
+              <a href="mailto:rahulmalu13@gmail.com">rahulmalu13@gmail.com ↗</a>
+            </div>
+            <div class="contact-info-card">
+              <span class="contact-label">LOCATION</span>
+              <p>Pune, Maharashtra, India</p>
+            </div>
+            <div class="contact-info-card">
+              <span class="contact-label">SOCIAL</span>
+              <a href="https://github.com/YOUR_GITHUB_USERNAME" target="_blank" rel="noopener noreferrer">GitHub ↗</a>
+              <a href="https://www.linkedin.com/in/YOUR_LINKEDIN_USERNAME/" target="_blank" rel="noopener noreferrer">LinkedIn ↗</a>
+            </div>
+            <p class="contact-note">All enquiries are delivered to one inbox. The selected subject helps me identify the purpose of your message.</p>
+          </div>
+
+          <form id="contact-form" class="contact-form">
+            <!-- Replace this with your Web3Forms access key -->
+            <input type="hidden" name="access_key" id="web3forms-access-key" value="__WEB3FORMS_ACCESS_KEY__">
+            <input type="hidden" name="from_name" value="Rahul Malu Portfolio">
+            <input type="checkbox" name="botcheck" class="botcheck" tabindex="-1" autocomplete="off">
+
+            <div class="form-row">
+              <div class="form-group">
+                <label for="name">Your name</label>
+                <input id="name" name="name" type="text" placeholder="Enter your name" maxlength="100" required>
+              </div>
+              <div class="form-group">
+                <label for="email">Email address</label>
+                <input id="email" name="email" type="email" placeholder="you@example.com" maxlength="150" required>
+              </div>
+            </div>
+
+            <div class="form-group">
+              <label for="subject">Email subject</label>
+              <select id="subject" name="subject" required>
+                <option value="">Select an enquiry type</option>
+                <option value="General Enquiry - Portfolio">General Enquiry</option>
+                <option value="Career Opportunity - Rahul Malu">Career Opportunity</option>
+                <option value="Internship Opportunity - Rahul Malu">Internship</option>
+                <option value="Project Collaboration - Rahul Malu">Project Collaboration</option>
+                <option value="Technical Discussion - Rahul Malu">Technical Discussion</option>
+                <option value="General Contact - Rahul Malu">Other</option>
+              </select>
+            </div>
+
+            <div class="form-group">
+              <label for="message">Your message</label>
+              <textarea id="message" name="message" rows="6" placeholder="Tell me a little about your enquiry..." maxlength="5000" required></textarea>
+            </div>
+
+            <button type="submit" class="button button-primary submit-button">
+              Send Message <span>↗</span>
+            </button>
+            <p id="form-status" class="form-status" role="status" aria-live="polite"></p>
+          </form>
+        </div>
+      </div>
+    </section>
+    <footer class="site-footer">
+        <div class="container footer-content">
+            <a class="logo" href="Rahulmalu01/">RM<span>.</span></a>
+            <p>Designed & built by Rahul Malu.</p>
+            <a href="Rahulmalu01/">Back to top ↑</a>
+        </div>
+        <div class="container copyright">© <span id="year"></span> Rahul Malu. All rights reserved.</div>
+    </footer>
+</body>
+</html>
