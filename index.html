@@ -185,34 +185,68 @@
           <p class="eyebrow">05 / EDUCATION</p>
           <h2>My academic <span>journey.</span></h2>
         </div>
-        <div class="timeline">
-          <!-- MIT ADT University -->
-          <article class="timeline-item">
-            <span class="timeline-dot"></span>
-            <p class="timeline-date">AUGUST 2023 — MAY 2027</p>
-            <h3>Bachelor of Technology (B.Tech)</h3>
-            <h4>MIT Art, Design and Technology University, Pune</h4>
-            <p>Computer Science Engineering</p>
-            <p><strong>CGPA: 8.18</strong></p>
-          </article>
-          <!-- The Orbis School -->
-          <article class="timeline-item">
-            <span class="timeline-dot"></span>
-            <p class="timeline-date">JUNE 2021 — MAY 2023</p>
-            <h3>Higher Secondary Education</h3>
-            <h4>The Orbis School, Pune</h4>
-            <p>Science</p>
-            <p><strong>Percentage: 75%</strong></p>
-          </article>
-          <!-- Wisdom World School -->
-          <article class="timeline-item">
-            <span class="timeline-dot"></span>
-            <p class="timeline-date">MARCH 2020 — APRIL 2021</p>
-            <h3>Secondary Education</h3>
-            <h4>Wisdom World School, Pune</h4>
-            <p>Science</p>
-            <p><strong>Percentage: 93%</strong></p>
-          </article>
+        <div class="education-layout">
+          <div class="education-list" role="group" aria-label="Select an education milestone">
+            <button class="education-option is-active" type="button" aria-pressed="true"
+              data-index="01" data-period="AUGUST 2023 — MAY 2027"
+              data-qualification="Bachelor of Technology (B.Tech)"
+              data-institution="MIT Art, Design and Technology University, Pune"
+              data-focus="Computer Science Engineering" data-result="8.18" data-result-label="CGPA">
+              <span class="education-option-index">01</span>
+              <span class="education-option-content">
+                <span class="timeline-date">AUGUST 2023 — MAY 2027</span>
+                <strong>Bachelor of Technology (B.Tech)</strong>
+                <span>MIT Art, Design and Technology University, Pune</span>
+              </span>
+              <span class="education-option-arrow" aria-hidden="true">↗</span>
+            </button>
+            <button class="education-option" type="button" aria-pressed="false"
+              data-index="02" data-period="JUNE 2021 — MAY 2023"
+              data-qualification="Higher Secondary Education"
+              data-institution="The Orbis School, Pune"
+              data-focus="Science" data-result="75%" data-result-label="Percentage">
+              <span class="education-option-index">02</span>
+              <span class="education-option-content">
+                <span class="timeline-date">JUNE 2021 — MAY 2023</span>
+                <strong>Higher Secondary Education</strong>
+                <span>The Orbis School, Pune</span>
+              </span>
+              <span class="education-option-arrow" aria-hidden="true">↗</span>
+            </button>
+            <button class="education-option" type="button" aria-pressed="false"
+              data-index="03" data-period="MARCH 2020 — APRIL 2021"
+              data-qualification="Secondary Education"
+              data-institution="Wisdom World School, Pune"
+              data-focus="Science" data-result="93%" data-result-label="Percentage">
+              <span class="education-option-index">03</span>
+              <span class="education-option-content">
+                <span class="timeline-date">MARCH 2020 — APRIL 2021</span>
+                <strong>Secondary Education</strong>
+                <span>Wisdom World School, Pune</span>
+              </span>
+              <span class="education-option-arrow" aria-hidden="true">↗</span>
+            </button>
+          </div>
+          <aside class="education-panel" aria-live="polite" aria-atomic="true">
+            <div class="education-panel-top">
+              <span class="eyebrow">ACADEMIC SNAPSHOT</span>
+              <span class="education-count"><span id="education-index">01</span> / 03</span>
+            </div>
+            <div class="education-result">
+              <strong id="education-result">8.18</strong>
+              <span id="education-result-label">CGPA</span>
+            </div>
+            <div class="education-panel-details">
+              <p id="education-focus">Computer Science Engineering</p>
+              <h3 id="education-qualification">Bachelor of Technology (B.Tech)</h3>
+              <p id="education-institution">MIT Art, Design and Technology University, Pune</p>
+              <span id="education-period">AUGUST 2023 — MAY 2027</span>
+            </div>
+            <div class="education-panel-footer">
+              <span class="status-dot"></span>
+              <span>Learning through every chapter</span>
+            </div>
+          </aside>
         </div>
       </div>
     </section>

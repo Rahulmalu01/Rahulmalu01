@@ -34,6 +34,48 @@ if (yearElement) {
   yearElement.textContent = new Date().getFullYear();
 }
 
+// Update the education snapshot when a milestone is selected
+const educationOptions = document.querySelectorAll(".education-option");
+const educationPanel = document.querySelector(".education-panel");
+
+if (educationOptions.length && educationPanel) {
+  const educationIndex = document.getElementById("education-index");
+  const educationResult = document.getElementById("education-result");
+  const educationResultLabel = document.getElementById("education-result-label");
+  const educationFocus = document.getElementById("education-focus");
+  const educationQualification = document.getElementById("education-qualification");
+  const educationInstitution = document.getElementById("education-institution");
+  const educationPeriod = document.getElementById("education-period");
+
+  if (
+    educationIndex &&
+    educationResult &&
+    educationResultLabel &&
+    educationFocus &&
+    educationQualification &&
+    educationInstitution &&
+    educationPeriod
+  ) {
+    educationOptions.forEach((option) => {
+      option.addEventListener("click", () => {
+        educationOptions.forEach((item) => {
+          const isSelected = item === option;
+          item.classList.toggle("is-active", isSelected);
+          item.setAttribute("aria-pressed", String(isSelected));
+        });
+
+        educationIndex.textContent = option.dataset.index;
+        educationResult.textContent = option.dataset.result;
+        educationResultLabel.textContent = option.dataset.resultLabel;
+        educationFocus.textContent = option.dataset.focus;
+        educationQualification.textContent = option.dataset.qualification;
+        educationInstitution.textContent = option.dataset.institution;
+        educationPeriod.textContent = option.dataset.period;
+      });
+    });
+  }
+}
+
 // Contact form using Web3Forms
 const contactForm = document.getElementById("contact-form");
 
