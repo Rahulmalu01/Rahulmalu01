@@ -6,9 +6,9 @@ A responsive static portfolio website built with HTML, CSS and vanilla JavaScrip
 
 Open `index.html` and replace these placeholders:
 
-- `YOUR_EMAIL@example.com` with your professional email address.
-- `YOUR_USERNAME` with your GitHub username.
-- `YOUR_LINKEDIN` with your LinkedIn profile slug.
+- `rahulmalu25@example.com` with your professional email address.
+- `Rahulmalu01` with your GitHub username.
+- `rahulmalu01` with your LinkedIn profile slug.
 - Each project card's `https://github.com/` URL with the correct repository URL.
 - Add a resume link if you want to make your CV available.
 
@@ -31,9 +31,9 @@ Then visit http://localhost:8000.
 3. Open the repository's **Settings → Pages**.
 4. Under **Build and deployment**, choose **Deploy from a branch**.
 5. Select branch **main** and folder **/(root)**, then save.
-6. Wait for GitHub Pages to publish the site. Your URL will look like `https://YOUR_USERNAME.github.io/rahul-portfolio/`.
+6. Wait for GitHub Pages to publish the site. Your URL will look like `https://Rahulmalu01.github.io/rahul-portfolio/`.
 
-For a user/organization site repository named `YOUR_USERNAME.github.io`, the site is published at `https://YOUR_USERNAME.github.io/`.
+For a user/organization site repository named `Rahulmalu01.github.io`, the site is published at `https://Rahulmalu01.github.io/`.
 
 ## Files
 
