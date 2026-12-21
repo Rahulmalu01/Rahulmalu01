@@ -603,6 +603,96 @@ button, a {
   margin-top: 20px;
 }
 
+.certifications-grid {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 20px;
+}
+
+.certificate-card {
+  background: var(--surface);
+  border: 1px solid var(--border);
+  border-radius: 10px;
+  padding: 22px;
+  transition: transform 0.2s, border-color 0.2s;
+}
+
+.certificate-card:hover {
+  transform: translateY(-5px);
+  border-color: rgba(167, 139, 250, 0.5);
+}
+
+.certificate-top {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  margin-bottom: 18px;
+}
+
+.certificate-index {
+  color: var(--accent);
+  font-family: var(--mono);
+  font-size: 12px;
+}
+
+.certificate-platform {
+  color: var(--muted);
+  font-family: var(--mono);
+  font-size: 9px;
+}
+
+.certificate-art {
+  height: 155px;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  gap: 8px;
+  border-radius: 7px;
+  margin-bottom: 21px;
+  overflow: hidden;
+}
+
+.certificate-art span {
+  display: grid;
+  place-items: center;
+  width: 70px;
+  height: 70px;
+  border: 1px solid rgba(255,255,255,.35);
+  border-radius: 50%;
+  font-family: var(--mono);
+  font-size: 22px;
+  font-weight: 500;
+}
+
+.certificate-art small {
+  font-family: var(--mono);
+  font-size: 9px;
+  letter-spacing: 1.5px;
+  color: rgba(255,255,255,.75);
+}
+
+.art-docker { background: linear-gradient(135deg, #1f5e78, #172b46); }
+.art-aws { background: linear-gradient(135deg, #69502c, #302641); }
+.art-django { background: linear-gradient(135deg, #1f5148, #172b46); }
+.art-python { background: linear-gradient(135deg, #3d4f79, #242a4a); }
+
+.certificate-card h3 {
+  font-size: 19px;
+  margin-bottom: 7px;
+}
+
+.certificate-provider {
+  color: var(--muted);
+  font-size: 11px;
+  margin-bottom: 16px;
+}
+
+.certificate-provider strong {
+  color: #d8dcef;
+  font-weight: 600;
+}
+
 .timeline {
   max-width: 760px;
   margin-left: 8px;
@@ -1100,6 +1190,7 @@ button, a {
   .contact-grid { grid-template-columns: 1fr; }
   .about-grid { gap: 35px; }
   .projects-grid { grid-template-columns: 1fr; }
+  .certifications-grid { grid-template-columns: 1fr; }
   .education-layout { grid-template-columns: 1fr; gap: 20px; }
   .project-card > p { min-height: 0; }
   .contact-grid { gap: 35px; }
